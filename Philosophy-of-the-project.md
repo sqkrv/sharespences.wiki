@@ -25,3 +25,5 @@ These are the points I tried and will try to keep in mind during the lifespan of
 - My specific use cases -first
 - My friends are my stakeholders
 - Tailored for user's experience
+
+Also, the name of the project implies that it's built on sharing factor. Basically it means that features are primarily focused on group expenses, users knowing their debts to their friends etc.
